@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: none;
+  transition: all 0.3s ease;
+}
+
+.menu li {
+  margin: 10px 0;
+  transform: translateX(-50px);
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.menu.show {
+  display: block;
+}
+
+.menu.show li {
+  transform: translateX(0);
+  opacity: 1;
+}
